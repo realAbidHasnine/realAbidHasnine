@@ -15,7 +15,7 @@
 ### TECH STACK
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=c,cpp,java,spring,mysql,postgres,rabbitmq,docker,js,python,mongodb&theme=dark" />
+<img src="https://skillicons.dev/icons?i=c,cpp,java,spring,mysql,postgres,rabbitmq,docker,aws,js,python,mongodb,graalvm&theme=dark" />
 </p>
 
 ---
